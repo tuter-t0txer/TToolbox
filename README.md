@@ -18,7 +18,7 @@ Windows 版免安装：解压到非系统盘，双击 `T工具箱.exe`；卸载�
 
 ```
 d470abd20348373d112ea38d7b15cc3fad1e76f43369f452e8a046dfa1a2f539  TToolbox-1.0-win64.zip
-c3608faa5d27fa7b0db3d38e4b39b184ed990261f4ddd11e842453e239424126  TToolbox-1.0.apk
+7da6c46bddf857ed5170e8cf103d38d6cbecffecd940598e7b16f0dca9922f9b  TToolbox-1.0.apk
 ```
 
 ## 功能
