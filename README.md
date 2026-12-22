@@ -9,15 +9,15 @@
 
 | 平台 | 文件 | 大小 |
 | --- | --- | --- |
-| Windows 10/11 x64 | `TToolbox-1.0-win64.zip` | 169 MB（解压 230 MB） |
+| Windows 10/11 x64 | `TToolbox-1.0-setup.exe` | 160 MB（安装后 230 MB） |
 | Android 7.0+ | `TToolbox-1.0.apk` | 29 KB |
 
-Windows 版免安装：解压到非系统盘，双击 `T工具箱.exe`；卸载双击 `卸载 T工具箱.exe`。
+Windows 版：双击 `TToolbox-1.0-setup.exe` 一路下一步装好，桌面/开始菜单自动建快捷方式；卸载走「设置 → 应用」或开始菜单里的卸载项。
 
 校验（SHA256）：
 
 ```
-d470abd20348373d112ea38d7b15cc3fad1e76f43369f452e8a046dfa1a2f539  TToolbox-1.0-win64.zip
+67cc75c031d5af15a48b97d2991cda8e874e80a1947ce2bef62d9e696332b446  TToolbox-1.0-setup.exe
 7da6c46bddf857ed5170e8cf103d38d6cbecffecd940598e7b16f0dca9922f9b  TToolbox-1.0.apk
 ```
 
