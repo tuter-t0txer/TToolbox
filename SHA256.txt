@@ -1,2 +1,2 @@
-67cc75c031d5af15a48b97d2991cda8e874e80a1947ce2bef62d9e696332b446  TToolbox-1.0-setup.exe
+83a43cec2931340594f0f1240efabde2de4263dd74c64c2eba06f901be79601a  TToolbox-1.2-beta-setup.exe
 7da6c46bddf857ed5170e8cf103d38d6cbecffecd940598e7b16f0dca9922f9b  TToolbox-1.0.apk
