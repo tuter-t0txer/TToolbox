@@ -333,18 +333,18 @@ section{scroll-margin-top:72px}
 <main id="top">
 <div class="wrap hero">
   <div>
-    <span class="tagpill"><i></i>v1.0 · 2026 年版 · Windows 10 / 11 + Android 7.0+</span>
+    <span class="tagpill"><i></i>v1.2 beta · 2026 测试版 · Windows 10 / 11</span>
     <h1>一个工具箱，<br>把<span class="grad">下载、梗图、歌词和热榜</span>都装进去。</h1>
     <p class="lead">
       贴个视频链接就下，不折腾命令行；搜梗图只收透明底 PNG；本机 Word / Excel / PPT 一搜就到；
       丢一首歌进去，它把人声听写成带时间戳的歌词，直接出 <span class="mono">.lrc</span>。
     </p>
     <div class="actions">
-      <a class="btn primary" href="#download">↓ 下载 v1.0</a>
+      <a class="btn primary" href="#download">↓ 下载 v1.2 beta</a>
       <a class="btn" href="#features">看看能干什么</a>
     </div>
     <div class="meta-row">
-      <span>电脑版 <b>≈ 161 MB</b>（安装后 230 MB）</span>
+      <span>电脑版 <b>160.5 MB</b>（安装后 230 MB）</span>
       <span>手机版 <b>≈ 40 KB</b></span>
       <span>界面 <b>毛玻璃 / 圆角</b></span>
     </div>
@@ -364,15 +364,15 @@ section{scroll-margin-top:72px}
     <div class="sec-head">
       <div class="kicker">Download</div>
       <h2>两个版本，同一个号</h2>
-      <p>电脑用 Windows 原生版，手机用安卓版，都叫 v1.0，都不用注册直接下。</p>
+      <p>电脑是 v1.2 beta 测试版（这版重点加了五行主题：火 / 水 / 木 / 金 / 土，换强调色、换图标、底色只染一层），手机还是 v1.0，都不用注册直接下。</p>
     </div>
 
     <div class="dl-grid">
       <!-- 原生版 -->
       <div class="dlcard rec">
         <div class="corner">当前版本</div>
-        <h3>原生版 <span class="v">v1.0</span></h3>
-        <div class="sub">2026 年版 · C++ 原生重写 · Win32 自绘界面 · 内置 whisper 语音识别</div>
+        <h3>原生版 <span class="v">v1.2 beta</span></h3>
+        <div class="sub">2026 测试版 · C++ 原生重写 · Win32 自绘界面 · 内置 whisper 语音识别</div>
         <ul>
           <li>下载 / 搜索 / 素材 / 文档 / 音乐 / 热榜 / 设置，七页一体</li>
           <li>丢歌进去出带时间戳的歌词，自动存同名 .lrc</li>
@@ -383,7 +383,7 @@ section{scroll-margin-top:72px}
           <span>setup</span><span>≈ 161 MB</span><span>安装版</span><span>含 ffmpeg / yt-dlp / whisper</span>
         </div>
         <div class="btns">
-          <a class="btn primary" href="https://github.com/tuter-t0txer/TToolbox/releases/latest/download/TToolbox-1.0-setup.exe">下载安装包 · 160.5 MB</a>
+          <a class="btn primary" href="https://github.com/tuter-t0txer/TToolbox/releases/download/v1.2-beta/TToolbox-1.2-beta-setup.exe">下载安装包 · 160.5 MB</a>
           <a class="btn ghost" href="https://github.com/tuter-t0txer/TToolbox/releases" target="_blank" rel="noopener">GitHub（备用）</a>
         </div>
       </div>
@@ -434,11 +434,11 @@ section{scroll-margin-top:72px}
       </div>
       <div class="chan">
         <div class="t"><span class="dot"></span>GitHub Releases</div>
-        <div class="d">备用渠道，看历史版本用。<span class="mono">/releases/latest/download/TToolbox-1.0-setup.exe</span> 永远指向最新一版。</div>
+        <div class="d">备用渠道，看历史版本用。<span class="mono">/releases/download/v1.2-beta/TToolbox-1.2-beta-setup.exe</span> 永远指向最新一版。</div>
       </div>
       <div class="chan warn">
         <div class="t"><span class="dot"></span>校验</div>
-        <div class="d">下完对一下：<span class="mono">certutil -hashfile 文件名 SHA256</span>，值应为 <span class="mono">67cc75c0…32b446</span>。</div>
+        <div class="d">下完对一下：<span class="mono">certutil -hashfile 文件名 SHA256</span>，值应为 <span class="mono">83a43cec…6601a</span>。</div>
       </div>
     </div>
   </div>
@@ -532,9 +532,32 @@ section{scroll-margin-top:72px}
     <div class="sec-head">
       <div class="kicker">Changelog</div>
       <h2>这一版是什么</h2>
-      <p>内部改了好多轮，对外只发这一个版本号：v1.0，2026 年版。</p>
+      <p>v1.2 beta 是测试版：加了五行主题（火 / 水 / 木 / 金 / 土），顺手把上次那个搜索页、下载页的问题都收了。</p>
     </div>
     <div class="log">
+      <div class="row">
+        <div class="ver">v1.2 beta<small>2026 测试版</small></div>
+        <div class="body"><b>五行主题：金 / 木 / 水 / 火 / 土</b>
+          <ul>
+            <li>一套主题换三样：强调色、窗口图标（纯色底 + 同色系那个 T）、窗口底色只淡淡染一层，不贴图</li>
+            <li>浅色和深色各有一套底色：切「浅色」不会还顶着黑底</li>
+            <li>装的时候选语言、再挑主题；装完在「设置 → 五行主题」随时切，点同一个再点一次退回原样</li>
+            <li>强调色、底色照样能自己调；主题开着时毛玻璃让位给主题底色</li>
+            <li>英文界面按文字宽度自适应，Select… 那种截断没了</li>
+          </ul>
+        </div>
+      </div>
+      <div class="row">
+        <div class="ver">v1.1 beta<small>2026 测试版</small></div>
+        <div class="body"><b>搜索页拆成两半，下载页删除改成真删</b>
+          <ul>
+            <li>左半边关键词搜，右半边随机抓取，要几条自己填，两次抓的不重样</li>
+            <li>搜完还能再筛：时长分四档（不限 / 5 分内 / 5–20 分 / 20 分以上），另加词排除</li>
+            <li>任务行点 × 直接移除：正在下的当轮撤掉，下完的连本地文件一起删，删掉的不会再复活</li>
+            <li>「清空」只清日志、状态和进度条，下载任务列表一条不动</li>
+          </ul>
+        </div>
+      </div>
       <div class="row">
         <div class="ver">v1.0<small>2026 年版</small></div>
         <div class="body"><b>磨砂背景实时化</b>
@@ -596,7 +619,7 @@ section{scroll-margin-top:72px}
     <div class="box">
       <h3>电脑怎么装</h3>
       <ol>
-        <li>下载 <code>TToolbox-1.0-setup.exe</code></li>
+        <li>下载 <code>TToolbox-1.2-beta-setup.exe</code></li>
         <li>双击运行，选安装目录（建议非系统盘），装完自动建快捷方式</li>
         <li>双击 <code>T工具箱.exe</code></li>
         <li>要卸载就双击 <code>卸载 T工具箱.exe</code></li>
@@ -657,7 +680,7 @@ section{scroll-margin-top:72px}
 <footer>
   <div class="wrap">
     <div class="foot">
-      <div>T工具箱 · TToolbox　<span class="mono">v1.0</span></div>
+      <div>T工具箱 · TToolbox　<span class="mono">v1.2 beta</span></div>
       <div class="links">
         <a href="#download">下载</a>
         <a href="#changelog">更新日志</a>
