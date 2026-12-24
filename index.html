@@ -134,7 +134,8 @@ section{padding:76px 0}
 hr.sep{border:0;border-top:1px solid var(--line);margin:0}
 
 /* ============ 下载卡 ============ */
-.dl-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.dl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:1180px){.dl-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:900px){.dl-grid{grid-template-columns:1fr}}
 .dlcard{
   position:relative;border-radius:var(--radius);border:1px solid var(--line);
@@ -363,8 +364,8 @@ section{scroll-margin-top:72px}
   <div class="wrap">
     <div class="sec-head">
       <div class="kicker">Download</div>
-      <h2>两个版本，同一个号</h2>
-      <p>电脑是 v1.2 beta 测试版（这版重点加了五行主题：火 / 水 / 木 / 金 / 土，换强调色、换图标、底色只染一层），手机还是 v1.0，都不用注册直接下。</p>
+      <h2>三个包，按需挑</h2>
+      <p>电脑有两个：<b>v1.2 beta</b> 是新东西（五行主题 + 搜索页拆两半），<b>v1.0 稳定版</b> 是老底子、最稳；手机是 v1.0。都不用注册，直接下。</p>
     </div>
 
     <div class="dl-grid">
@@ -385,6 +386,26 @@ section{scroll-margin-top:72px}
         <div class="btns">
           <a class="btn primary" href="https://github.com/tuter-t0txer/TToolbox/releases/download/v1.2-beta/TToolbox-1.2-beta-setup.exe">下载安装包 · 160.5 MB</a>
           <a class="btn ghost" href="https://github.com/tuter-t0txer/TToolbox/releases" target="_blank" rel="noopener">GitHub（备用）</a>
+        </div>
+      </div>
+
+      <!-- 稳定版 v1.0 -->
+      <div class="dlcard">
+        <div class="corner green">稳定版</div>
+        <h3>稳定版 <span class="v">v1.0</span></h3>
+        <div class="sub">2026 年版 · 功能少一点，但是最稳的一版 · 不想折腾就用它</div>
+        <ul>
+          <li>下载 / 素材 / 文档 / 音乐 / 热榜 / 设置，六页齐全</li>
+          <li>没有五行主题，界面还是老样子：深色 + 磨砂</li>
+          <li>搜索页就是一整页关键词搜，没有随机抓取和时长筛选</li>
+          <li>下载页的 × 只把任务移出列表，文件得自己去 downloads 删</li>
+        </ul>
+        <div class="facts">
+          <span>setup</span><span>≈ 161 MB</span><span>安装版</span><span>跑得最久</span>
+        </div>
+        <div class="btns">
+          <a class="btn primary" href="https://github.com/tuter-t0txer/TToolbox/releases/download/v1.0/TToolbox-1.0-setup.exe">下载稳定版 · 160.5 MB</a>
+          <a class="btn ghost" href="https://github.com/tuter-t0txer/TToolbox/releases" target="_blank" rel="noopener">GitHub</a>
         </div>
       </div>
 
@@ -430,7 +451,7 @@ section{scroll-margin-top:72px}
     <div class="channels">
       <div class="chan">
         <div class="t"><span class="dot"></span>站内直链 · 推荐</div>
-        <div class="d">电脑版和安卓版都走这条，不用注册也不用梯子。大包支持断点续传，断了重新点会接着下。</div>
+        <div class="d">电脑版（beta / 稳定版）和安卓版都走这条，不用注册也不用梯子。大包支持断点续传，断了重新点会接着下。</div>
       </div>
       <div class="chan">
         <div class="t"><span class="dot"></span>GitHub Releases</div>
@@ -438,7 +459,7 @@ section{scroll-margin-top:72px}
       </div>
       <div class="chan warn">
         <div class="t"><span class="dot"></span>校验</div>
-        <div class="d">下完对一下：<span class="mono">certutil -hashfile 文件名 SHA256</span>，值应为 <span class="mono">83a43cec…6601a</span>。</div>
+        <div class="d">下完对一下：<span class="mono">certutil -hashfile 文件名 SHA256</span>。v1.2 beta 应为 <span class="mono">83a43cec…6601a</span>，v1.0 稳定版应为 <span class="mono">67cc75c0…32b446</span>。</div>
       </div>
     </div>
   </div>
