@@ -13,13 +13,13 @@
 | Windows 10/11 x64 轻量版 | `TToolbox-1.4-lite-setup.exe` | 36.4 MB（不含歌词模型） |
 | Android 7.0+ | `TToolbox-1.0.apk` | 29 KB |
 
-Windows 版：双击 `TToolbox-1.4-setup.exe` 一路下一步装好，桌面/开始菜单自动建快捷方式；卸载走「设置 → 应用」或开始菜单里的卸载项。
+Windows 版：双击 `TToolbox-1.4-setup.exe` 装好，桌面/开始菜单自动建快捷方式；安装时可自选目录，默认挑第一个非系统盘（如 D 盘），不想装 C 盘就在目录页改到别处；卸载走「设置 → 应用」或开始菜单里的卸载项。
 
 校验（SHA256）：
 
 ```
-950015c5eb883990a64b1588c510a6ef95aeeb7a6688e3bde631c7c47de7ebad  TToolbox-1.4-setup.exe
-1da88413a9cf61b6633091b89aff5244835fdbe2a5550c76056bc5ae966b54c8  TToolbox-1.4-lite-setup.exe
+17e2edabe3986f61d98add5d78e7741f99f856fb2b906b72f140497ec0f11973  TToolbox-1.4-setup.exe
+6dc1f888a5b0930d337fa99041ec6045fe78cced1f10e26b0272152507073fcc  TToolbox-1.4-lite-setup.exe
 7da6c46bddf857ed5170e8cf103d38d6cbecffecd940598e7b16f0dca9922f9b  TToolbox-1.0.apk
 ```
 
