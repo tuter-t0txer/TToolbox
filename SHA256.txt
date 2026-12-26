@@ -1,4 +1,4 @@
-4084f4168512bcc8f7ebd92c22cb752b3e0cdbc64230e606664291e4037e76dd  TToolbox-1.3-beta-setup.exe
-0fa8dbd63085d45975a855a1b430f1e241820596a9fe37fed6901c6959ecd748  TToolbox-1.3-beta-lite-setup.exe
+950015c5eb883990a64b1588c510a6ef95aeeb7a6688e3bde631c7c47de7ebad  TToolbox-1.4-setup.exe
+1da88413a9cf61b6633091b89aff5244835fdbe2a5550c76056bc5ae966b54c8  TToolbox-1.4-lite-setup.exe
 67cc75c031d5af15a48b97d2991cda8e874e80a1947ce2bef62d9e696332b446  TToolbox-1.0-setup.exe
 7da6c46bddf857ed5170e8cf103d38d6cbecffecd940598e7b16f0dca9922f9b  TToolbox-1.0.apk
