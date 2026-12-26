@@ -125,6 +125,22 @@ h1 .grad{background:linear-gradient(115deg,#7fb0ff,#a78bfa 55%,#f0abfc);-webkit-
 .glasscard .bar em{margin-left:8px;font-style:normal;font-size:12px;color:var(--dim);font-family:var(--mono)}
 .glasscard img{display:block;width:100%;height:auto}
 
+/* 首页轮播 */
+.carousel{position:relative;overflow:hidden}
+.carousel .track{display:flex;transition:transform .5s ease}
+.carousel .slide{flex:0 0 100%;aspect-ratio:1.45/1}
+.carousel .slide img{width:100%;height:100%;object-fit:cover;display:block}
+.car-arrow{position:absolute;top:50%;transform:translateY(-50%);width:30px;height:30px;border-radius:50%;border:1px solid var(--line2);background:rgba(10,14,19,.55);color:#c3cfdd;display:flex;align-items:center;justify-content:center;font-size:16px;line-height:1;cursor:pointer;opacity:0;transition:opacity .2s;z-index:2}
+.glasscard:hover .car-arrow{opacity:1}
+.car-arrow.prev{left:12px}
+.car-arrow.next{right:12px}
+.car-dots{position:absolute;left:0;right:0;bottom:12px;display:flex;gap:7px;justify-content:center;z-index:2}
+.car-dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.35);cursor:pointer;transition:all .2s}
+.car-dots i.on{background:#fff;width:18px;border-radius:999px}
+@media(max-width:980px){
+  .car-arrow{opacity:1}
+}
+
 /* ============ 通用区块 ============ */
 section{padding:76px 0}
 .sec-head{margin-bottom:38px;max-width:660px}
@@ -353,7 +369,17 @@ section{scroll-margin-top:72px}
 
   <div class="glasscard">
     <div class="bar"><span></span><span></span><span></span><em>T工具箱.exe</em></div>
-    <img src="shot-settings.png" alt="T工具箱 设置页：毛玻璃外观、主题、磨砂浓度" />
+    <div class="carousel" id="heroCarousel">
+      <div class="track">
+        <div class="slide"><img src="shot-download.png" alt="下载页：粘贴链接、清晰度选项、队列与日志" /></div>
+        <div class="slide"><img src="shot-hot.png" alt="热榜页：B站排行 50 条，含播放量与 UP 名" /></div>
+        <div class="slide"><img src="shot-music.png" alt="音乐页：选中音频，自动识别出带时间戳歌词" /></div>
+        <div class="slide"><img src="shot-settings.png" alt="设置页：毛玻璃外观、主题、磨砂浓度" /></div>
+      </div>
+      <button class="car-arrow prev" type="button" aria-label="上一张">‹</button>
+      <button class="car-arrow next" type="button" aria-label="下一张">›</button>
+      <div class="car-dots" id="heroDots"></div>
+    </div>
   </div>
 </div>
 
@@ -802,6 +828,34 @@ document.querySelectorAll('a[download]').forEach(function(a){
       document.body.removeChild(t);
     }
   });
+})();
+
+/* 首页截图轮播 */
+(function(){
+  var box=document.getElementById('heroCarousel');
+  if(!box) return;
+  var track=box.querySelector('.track');
+  var total=track.children.length;
+  var dots=document.getElementById('heroDots');
+  var idx=0, timer=null;
+  for(var i=0;i<total;i++){
+    var d=document.createElement('i');
+    (function(n){ d.addEventListener('click',function(){ go(n); reset(); }); })(i);
+    dots.appendChild(d);
+  }
+  function render(){
+    track.style.transform='translateX(-'+(idx*100)+'%)';
+    var ds=dots.children;
+    for(var i=0;i<ds.length;i++) ds[i].classList.toggle('on',i===idx);
+  }
+  function go(n){ idx=(n+total)%total; render(); }
+  function start(){ timer=setInterval(function(){ go(idx+1); },4000); }
+  function reset(){ clearInterval(timer); start(); }
+  box.querySelector('.prev').addEventListener('click',function(){ go(idx-1); reset(); });
+  box.querySelector('.next').addEventListener('click',function(){ go(idx+1); reset(); });
+  box.addEventListener('mouseenter',function(){ clearInterval(timer); });
+  box.addEventListener('mouseleave',start);
+  render(); start();
 })();
 </script>
 </body>
