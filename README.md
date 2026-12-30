@@ -3,29 +3,30 @@
 一个 Windows 桌面小工具，顺手把「下视频、搜梗图、识别歌词、追热榜」放进一个界面里。
 另有一个安卓端（B 站热榜 + 梗图入口），40 KB。
 
-当前版本：**v1.4（2026 稳定版）**，这版把音频下载补了回来：可以只取音频（mp3），转出的音频还能写自己的作者署名；安卓端仍为 v1.0。
+当前版本：**v1.5（2026 稳定版）**，这版加了编码转换页：文字 / 文件在 UTF-8、GBK、GB18030 之间按字节互转，乱码能救；随机抓取不再老重复；启动自动查更新；安卓端仍为 v1.0。
 
 ## 下载
 
 | 平台 | 文件 | 大小 |
 | --- | --- | --- |
-| Windows 10/11 x64 完整版 | `TToolbox-1.4-setup.exe` | 160.5 MB（安装后 230 MB） |
-| Windows 10/11 x64 轻量版 | `TToolbox-1.4-lite-setup.exe` | 36.4 MB（不含歌词模型） |
+| Windows 10/11 x64 完整版 | `TToolbox-1.5-setup.exe` | 161.6 MB（含 141 MB 歌词模型，安装后约 230 MB） |
+| Windows 10/11 x64 轻量版 | `TToolbox-1.5-lite-setup.exe` | 38.8 MB（不含歌词模型） |
 | Android 7.0+ | `TToolbox-1.0.apk` | 29 KB |
 
-Windows 版：双击 `TToolbox-1.4-setup.exe` 装好，桌面/开始菜单自动建快捷方式；安装时可自选目录，默认挑第一个非系统盘（如 D 盘），不想装 C 盘就在目录页改到别处；卸载走「设置 → 应用」或开始菜单里的卸载项。
+Windows 版：双击 `TToolbox-1.5-setup.exe` 装好，桌面/开始菜单自动建快捷方式；安装时可自选目录，默认挑第一个非系统盘（如 D 盘），不想装 C 盘就在目录页改到别处；卸载走「设置 → 应用」里的卸载项。
 
 校验（SHA256）：
 
 ```
-17e2edabe3986f61d98add5d78e7741f99f856fb2b906b72f140497ec0f11973  TToolbox-1.4-setup.exe
-6dc1f888a5b0930d337fa99041ec6045fe78cced1f10e26b0272152507073fcc  TToolbox-1.4-lite-setup.exe
+40d4eb83f3316ade8ee69c99c6b713f9591ae12d4c7d47028252cab96c304eff  TToolbox-1.5-setup.exe
+cc34959266bef6b9bd7fd5bd01a6c09d8410cdc8b67472f56d9218bb6ba0e71e  TToolbox-1.5-lite-setup.exe
 7da6c46bddf857ed5170e8cf103d38d6cbecffecd940598e7b16f0dca9922f9b  TToolbox-1.0.apk
 ```
 
 ## 功能
 
 - **视频 / 音频下载**：B站 / 抖音链接，1080P / 720P / 480P / 最佳，可勾「仅音频」只取 mp3，走 yt-dlp + ffmpeg；转出音频的作者 / 歌手署名可在设置里自定义（留空用本机用户名）；任务行 × 是移除（正在下的当轮撤掉，下完的连文件一起删），清空只清日志不动任务
+- **编码转换**：文字 / 文件在 UTF-8 / GBK / GB18030 之间按真实字节互转，乱码可救，单字也能转，结果左对齐自动换行
 - **搜索页（v1.1 重做）**：左半边关键词搜 B站 / 抖音，可按时长和排除词再筛；右半边从热门分区随机抓取 N 条，两边都能一键加入下载队列
 - **歌词识别**：本地 whisper.cpp，把歌里的人声听写成带时间戳的 `.lrc`，全程离线
 - **文档速查**：扫本机 Word / Excel / PPT / WPS，点一行在资源管理器定位
@@ -35,9 +36,9 @@ Windows 版：双击 `TToolbox-1.4-setup.exe` 装好，桌面/开始菜单自动
 
 ## 技术
 
-- Windows 端：C++20 + Win32 + GDI+ 自绘，单文件 exe 1.6 MB，不依赖 Python / 运行时
+- Windows 端：C++20 + Win32 + GDI+ 自绘，单文件 exe 1.8 MB，不依赖 Python / 运行时
 - 安卓端：Java 单 Activity，手工 aapt2 + javac + d8 + apksigner 构建，不用 Gradle
-- 歌词：whisper.cpp + ggml-base 模型（141 MB，随包分发）
+- 歌词：whisper.cpp + ggml-base 模型（141 MB，完整版随包分发；轻量版用时再下）
 
 ## 构建
 
