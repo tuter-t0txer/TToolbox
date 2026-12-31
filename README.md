@@ -3,23 +3,23 @@
 一个 Windows 桌面小工具，顺手把「下视频、搜梗图、识别歌词、追热榜」放进一个界面里。
 另有一个安卓端（B 站热榜 + 梗图入口），40 KB。
 
-当前版本：**v1.5（2026 稳定版）**，这版加了编码转换页：文字 / 文件在 UTF-8、GBK、GB18030 之间按字节互转，乱码能救，解不开的字节原样保留、个别字编码不下兜底留着不再变问号、也不整段清空；随机抓取不再老重复；更新检查拆成 GitHub / Gitee 双渠道各查各的；安卓端仍为 v1.0。
+当前版本：**v1.5.1（2026 稳定版）**，这版把提示条换成下载页同款全宽卡片、不再用悬浮胶囊；编码转码整体容错，粘入的乱码可救回中文，压不回的字不整段清空、也不变问号；补齐五行主题（火/水/木/金/土）独立图标。安卓端仍为 v1.0。
 
 ## 下载
 
 | 平台 | 文件 | 大小 |
 | --- | --- | --- |
-| Windows 10/11 x64 完整版 | `TToolbox-1.5-setup.exe` | 161.6 MB（含 141 MB 歌词模型，安装后约 230 MB） |
-| Windows 10/11 x64 轻量版 | `TToolbox-1.5-lite-setup.exe` | 38.8 MB（不含歌词模型） |
+| Windows 10/11 x64 完整版 | `TToolbox-1.5.1-setup.exe` | 160.2 MB（含 141 MB 歌词模型，安装后约 230 MB） |
+| Windows 10/11 x64 轻量版 | `TToolbox-1.5.1-lite-setup.exe` | 37.3 MB（不含歌词模型） |
 | Android 7.0+ | `TToolbox-1.0.apk` | 29 KB |
 
-Windows 版：双击 `TToolbox-1.5-setup.exe` 装好，桌面/开始菜单自动建快捷方式；安装时可自选目录，默认挑第一个非系统盘（如 D 盘），不想装 C 盘就在目录页改到别处；卸载走「设置 → 应用」里的卸载项。
+Windows 版：双击 `TToolbox-1.5.1-setup.exe` 装好，桌面/开始菜单自动建快捷方式；安装时可自选目录，默认挑第一个非系统盘（如 D 盘），不想装 C 盘就在目录页改到别处；卸载走「设置 → 应用」里的卸载项。
 
 校验（SHA256）：
 
 ```
-2B955CABE009D73A3608587427DC44763825DD322B8F94C700CD468E1799BE8B  TToolbox-1.5-setup.exe
-C8A8A8A58A8757747764EAF66DC8D1295E8C3D5DBBEE9845F22D0F418062C28F  TToolbox-1.5-lite-setup.exe
+83785C1C388E90C185D5D48B912D11A1138F4488075DBF471EC7C83863922AE7  TToolbox-1.5.1-setup.exe
+1D1A47EF02F7B265D9BE441D64B12BDE3EC91FC47BDE129182D5A1E2B689EFC6  TToolbox-1.5.1-lite-setup.exe
 7da6c46bddf857ed5170e8cf103d38d6cbecffecd940598e7b16f0dca9922f9b  TToolbox-1.0.apk
 ```
 
