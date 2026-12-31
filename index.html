@@ -510,7 +510,7 @@ section{scroll-margin-top:72px}
       </div>
       <div class="chan warn">
         <div class="t"><span class="dot"></span>校验</div>
-        <div class="d">下完对一下：<span class="mono">certutil -hashfile 文件名 SHA256</span>。v1.5 完整版应为 <span class="mono">40d4eb83…304eff</span>，轻量版应为 <span class="mono">cc349592…a0e71e</span>，v1.0 稳定版应为 <span class="mono">67cc75c0…32b446</span>。</div>
+        <div class="d">下完对一下：<span class="mono">certutil -hashfile 文件名 SHA256</span>。v1.5 完整版应为 <span class="mono">BD2910FB…155D3F2</span>，轻量版应为 <span class="mono">2AC11122…CB893C</span>，v1.0 稳定版应为 <span class="mono">67cc75c0…32b446</span>。</div>
       </div>
     </div>
   </div>
@@ -611,9 +611,9 @@ section{scroll-margin-top:72px}
   <div class="ver">v1.5<small>2026 稳定版</small></div>
   <div class="body"><b>编码转换 + 随机去重 + 在线更新</b>
     <ul>
-      <li>编码页：文字 / 文件在 UTF-8 / GBK / GB18030 之间按字节互转，乱码可救，单字也能转，结果左对齐自动换行</li>
+      <li>编码页：文字 / 文件在 UTF-8 / GBK / GB18030 之间按字节互转，乱码可救，单字也能转，结果左对齐自动换行；解不开的字节原样保留，不再替换成问号，缺字另存会拦下提示</li>
       <li>随机抓取：6 分区各自洗牌，上一轮抓过的先排除，连点基本不重样</li>
-      <li>启动静默查更新，新版自动下载，下好点「立即更新」覆盖安装；设置页可手动再查</li>
+      <li>更新检查拆成 GitHub / Gitee 双渠道，设置页两行各带独立按钮，点哪行查哪个渠道；启动静默查 GitHub，新版自动下载，下好点「立即更新」覆盖安装</li>
       <li>设置页可滚动，更新检查行不再被挡；下载目录不默认 C 盘</li>
       <li>修复 whisper-cli 启动报错 0xc0000022；复制成功提示统一成日志卡片样式</li>
     </ul>
