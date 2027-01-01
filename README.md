@@ -3,7 +3,7 @@
 一个 Windows 桌面小工具，顺手把「下视频、搜梗图、识别歌词、追热榜」放进一个界面里。
 另有一个安卓端（B 站热榜 + 梗图入口），40 KB。
 
-当前稳定版：**v1.5.1**；另有 **v1.5.2-beta 测试版**，修复检查更新拉包后直接静默覆盖旧版本。稳定版把提示条换成下载页同款全宽卡片、不再用悬浮胶囊；编码转码整体容错，粘入的乱码可救回中文，压不回的字不整段清空、也不变问号；补齐五行主题（火/水/木/金/土）独立图标。安卓端仍为 v1.0。
+当前稳定版：**v1.5.1**；另有 **v1.5.3-beta 测试版**，修复中文安装路径下歌词识别崩溃：启动自动补齐缺失运行库，不再报退出码 0xC0000022。稳定版把提示条换成下载页同款全宽卡片、不再用悬浮胶囊；编码转码整体容错，粘入的乱码可救回中文，压不回的字不整段清空、也不变问号；补齐五行主题（火/水/木/金/土）独立图标。安卓端仍为 v1.0。
 
 ## 下载
 
@@ -11,8 +11,8 @@
 | --- | --- | --- |
 | Windows 10/11 x64 完整版（稳定版） | `TToolbox-1.5.1-setup.exe` | 160.2 MB（含 141 MB 歌词模型，安装后约 230 MB） |
 | Windows 10/11 x64 轻量版（稳定版） | `TToolbox-1.5.1-lite-setup.exe` | 37.3 MB（不含歌词模型） |
-| Windows 10/11 x64 完整版（测试版） | `TToolbox-1.5.2-beta-setup.exe` | 160.2 MB（更新链路修复，未长期验证） |
-| Windows 10/11 x64 轻量版（测试版） | `TToolbox-1.5.2-beta-lite-setup.exe` | 37.3 MB（不含歌词模型） |
+| Windows 10/11 x64 完整版（测试版） | `TToolbox-1.5.3-beta-setup.exe` | 160.2 MB（修复中文路径歌词识别崩溃，未长期验证） |
+| Windows 10/11 x64 轻量版（测试版） | `TToolbox-1.5.3-beta-lite-setup.exe` | 37.3 MB（不含歌词模型） |
 | Android 7.0+ | `TToolbox-1.0.apk` | 29 KB |
 
 Windows 版：双击 `TToolbox-1.5.1-setup.exe` 装好，桌面/开始菜单自动建快捷方式；安装时可自选目录，默认挑第一个非系统盘（如 D 盘），不想装 C 盘就在目录页改到别处；卸载走「设置 → 应用」里的卸载项。
@@ -20,8 +20,8 @@ Windows 版：双击 `TToolbox-1.5.1-setup.exe` 装好，桌面/开始菜单自�
 校验（SHA256）：
 
 ```
-E485B54165FB2B7191DAB31824A2C48F66A7EAC7C2B7215D87ED6CFB00656379  TToolbox-1.5.2-beta-setup.exe
-5FF148CA28C9E063C0531C4B31B6A265B2A50BADF65A9B0CE88998F4FD83A51A  TToolbox-1.5.2-beta-lite-setup.exe
+E922789D65900F449BB74D916D047EDFAA8B9636D67DA395700F0A25F9964E4F  TToolbox-1.5.3-beta-setup.exe
+F48A0B56114655EFE43703B4B2DED097A5AB39884F3F99DA8A9A17B0641813A4  TToolbox-1.5.3-beta-lite-setup.exe
 83785C1C388E90C185D5D48B912D11A1138F4488075DBF471EC7C83863922AE7  TToolbox-1.5.1-setup.exe
 1D1A47EF02F7B265D9BE441D64B12BDE3EC91FC47BDE129182D5A1E2B689EFC6  TToolbox-1.5.1-lite-setup.exe
 7da6c46bddf857ed5170e8cf103d38d6cbecffecd940598e7b16f0dca9922f9b  TToolbox-1.0.apk
